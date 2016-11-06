@@ -14,7 +14,6 @@ To pass the initial state from the server to the client we pass it as a prop cal
 import React from 'react'
 import { Provider } from 'react-redux'
 import { reducer, initStore, startClock } from '../store'
-import Link from 'next/link'
 import Clock from '../components/Clock'
 
 export default class Counter extends React.Component {
