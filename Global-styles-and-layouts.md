@@ -21,6 +21,8 @@ export default () => (
 )
 ```
 
+When the page is rendered, the `<style>` element will be placed in the `<head>`.
+
 Now, how do you do this for every page? In Next.js there's no concept of "global layout". Every page in your Next.js project is _complete_ and _self-sufficient_.
 
 If you've used WordPress in the past, it's similar to how every core template page has to invoke `get_header` and `get_footer`.
