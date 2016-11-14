@@ -1,8 +1,7 @@
-This page will answer:
-- How to configure typefaces
-- How to set global styles like
+This page will answer how to set global styles like
  - Your page's background color
- - Your global font size and family configuration
+ - Your global font size / font family configuration
+ - Any other styles you might want on `<body>` or `<html`>
 
 The easiest way to accomplish it is by using the [`<Head>` component](https://github.com/zeit/next.js#head-side-effects). For example, in `pages/index.js`:
 
