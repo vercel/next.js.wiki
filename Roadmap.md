@@ -56,6 +56,8 @@ import css from glamor
 
 and install the dependency yourself, at the specific version you want. We will help with documenting how to use Next.js with all the mainstream CSS-in-JS approaches.
 
+<em>Note: you can simply migrate to glamor moving forward by doing a webpack alias from `next/css` to `glamor` :)</em>
+
 ## Custom server runtime
 
 Instead of running `next start`, you might want to run `node server` instead, and start Next.js 100% programmatically.
