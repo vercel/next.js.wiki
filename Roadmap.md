@@ -124,6 +124,10 @@ or simply fall back to using `next/link`
 
 # 3.0.0
 
+The main priority right after `2.0.0` will be to land custom runtimes support. We're particularly interested in running Next.js on top of Inferno and Preact.
+
+In the foreseeable future, however, Next.js will continue to work directly on top of React.
+
 Some things we would like to contemplate for `3.0.0`, which we don't anticipate will be breaking or bloating changes:
 
 - Making sure dynamic module loading is easy (either via `System.import` or `require.ensure`)
