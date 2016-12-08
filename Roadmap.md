@@ -122,11 +122,11 @@ or simply fall back to using `next/link`
 - Webpack2 support
 - `getInitialProps` will receive an `ev` parameter with the event that originated the page load (in the case of for example, `popstate` or `click` on a `<Link />`)
 
-# 3.0.0
+# Next for Next
 
-The main priority right after `2.0.0` will be to land custom runtimes support. We're particularly interested in running Next.js on top of Inferno and Preact.
-
-In the foreseeable future, however, Next.js will continue to work directly on top of React.
+The main priorities right after `2.0.0` will be to land
+- Custom runtimes support. We're particularly interested in running Next.js on top of Inferno and Preact. In the foreseeable future, however, Next.js will continue to work directly on top of React.
+- Static site exporting via `next export`. This is potentially very interesting when combined with systems like Cordova / Phonegap
 
 Some things we would like to contemplate for `3.0.0`, which we don't anticipate will be breaking or bloating changes:
 
