@@ -1,6 +1,6 @@
 # Next.js 2.0.0
 
-This document describes the public roadmap to **Next.js 1.0.0**.
+This document describes the public roadmap to **Next.js 2.0.0**.
 
 Our intention after 2.0.0 is to **freeze the external API** and focus on improving:
 - Performance: fast builds, instant hot-reloading
