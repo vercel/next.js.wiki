@@ -1,0 +1,128 @@
+# Next.js 2.0.0
+
+This document describes the public roadmap to **Next.js 1.0.0**.
+
+Our intention after 2.0.0 is to **freeze the external API** and focus on improving:
+- Performance: fast builds, instant hot-reloading
+- Error handling: clear errors, source maps, stack traces
+- Documentation and examples
+
+## Custom Babel and WebPack (next.config.js)
+
+By defining a `next.config.js` you'll be able to override webpack and babel at runtime:
+
+```js
+module.exports = {
+  webpack (cfg) {
+    return { ...cfg, { your: 'extension' }
+  } 
+}
+```
+
+## Custom CSS solutions (custom Document)
+
+Issue tracking this: [#251](https://github.com/zeit/next.js/issues/251)
+
+Instead of shipping a built-in CSS solution, we're giving you the ability to **use any that you want**.
+
+Right now, pages get automatically wrapped in a `<Document />` tag that _flushes_ the `<head>` and `<style>` tags. Moving forward, you'll have the ability to define `pages/_document.js` and from there configure the CSS library of your choosing:
+
+- [Glamor](https://github.com/threepointone/glamor)
+- [styled-components](https://github.com/styled-components/styled-components)
+- Aphrodite
+
+We will be deprecating `next/css` in favor of the [styled-jsx](https://github.com/zeit/styled-jsx) transformation, because it gives you an experience that's very close to how the Web Platform and the Shadow DOM work:
+
+```js
+export default () => (
+  <div>
+    <p>My content here</p>
+    <style jsx>{`
+      p {
+        color: red
+      }
+    `}</style>
+  </div>
+)
+```
+
+This solution offers the smallest possible footprint of any available (around 500 bytes) and is the closest to the ideal of what the web platform can offer.
+
+Then, if you want to use glamor, you'll be able to use in your pages:
+
+```js
+import css from glamor
+```
+
+and install the dependency yourself, at the specific version you want. We will help with documenting how to use Next.js with all the mainstream CSS-in-JS approaches.
+
+## Custom server runtime
+
+Instead of running `next start`, you might want to run `node server` instead, and start Next.js 100% programmatically.
+
+Here's [an example](https://github.com/zeit/next.js/pull/352) of setting up Express and a custom route `/a` that goes to `./pages/b`:
+
+```js
+const express = require('express')
+const next = require('next')
+const accepts = require('accepts')
+const app = next('.', { dev: true })
+const handle = app.getRequestHandler()
+
+app.prepare()
+.then(() => {
+  const server = express()
+
+  server.use((req, res, next) => {
+    const accept = accepts(req)
+    const type = accept.type(['json', 'html'])
+    if (type === 'json') {
+      return handle(req, res)
+    }
+    next()
+  })
+
+  server.get('/a', (req, res) => {
+    return app.render(req, res, '/b', req.query)
+  })
+
+  server.get('*', (req, res) => {
+    return handle(req, res)
+  })
+
+  server.listen(3000)
+})
+```
+
+## Prefetching
+
+We will expose the route prefetching API as follows:
+
+```js
+import Link from 'next/prefetch'
+```
+
+By using that `<Link />` instead of `next/link`, a `ServiceWorker` will automatically prefetch the `href`.
+
+We think this is the key differentiating feature of this framework, and decided to include it in the core. Every single usage of Next.js within our company uses prefetching and we have not yet found a case where it's not extremely beneficial to the end-user experience.
+
+By making it explicit, the developer can also choose when not to prefetch:
+
+```js
+<Link href="/a" prefetch={false} />
+<Link href="/b" />
+```
+
+or simply fall back to using `next/link`
+
+## Other minor changes
+
+- Webpack2 support
+- `getInitialProps` will receive an `ev` parameter with the event that originated the page load (in the case of for example, `popstate` or `click` on a `<Link />`)
+
+# 3.0.0
+
+Some things we would like to contemplate for `3.0.0`, which we don't anticipate will be breaking or bloating changes:
+
+- Making sure dynamic module loading is easy (either via `System.import` or `require.ensure`)
+- Making sure you can "mount" next apps. For example, `/` could be your `homepage` next app, and `/blog` a sub-app
