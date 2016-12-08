@@ -31,7 +31,7 @@ Right now, pages get automatically wrapped in a `<Document />` tag that _flushes
 - [styled-components](https://github.com/styled-components/styled-components)
 - Aphrodite
 
-We will be deprecating `next/css` in favor of the [styled-jsx](https://github.com/zeit/styled-jsx) transformation, because it gives you an experience that's very close to how the Web Platform and the Shadow DOM work:
+We will be deprecating `next/css` in favor of the [styled-jsx](https://github.com/zeit/styled-jsx) transformation, because it solely relies on existing CSS knowledge:
 
 ```js
 export default () => (
@@ -46,15 +46,15 @@ export default () => (
 )
 ```
 
-This solution offers the smallest possible footprint of any available (around 500 bytes) and is the closest to the ideal of what the web platform can offer.
+This solution offers the smallest possible footprint (around 500 bytes) and is the closest to the ideal of what the web platform / shadow DOM can offer.
 
-Then, if you want to use glamor, you'll be able to use in your pages:
+Then, if you want to use glamor or others, you'll be able to directly include them in your pages:
 
 ```js
 import css from glamor
 ```
 
-and install the dependency yourself, at the specific version you want. We will help with documenting how to use Next.js with all the mainstream CSS-in-JS approaches.
+and install the dependencies yourself, at the specific versions you want. We will help with documenting how to use Next.js with all the mainstream CSS-in-JS approaches.
 
 <em>Note: you can simply migrate to glamor moving forward by doing a webpack alias from `next/css` to `glamor` :)</em>
 
