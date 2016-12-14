@@ -90,7 +90,7 @@ and the component can act as a wrapper:
 ```jsx
 import React from 'react'
 import Header from '../components/header'
-import Header from '../components/footer'
+import Footer from '../components/footer'
 export default ({ children }) => (
   <div>
     <Header />
