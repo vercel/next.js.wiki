@@ -120,6 +120,7 @@ or simply fall back to using `next/link`
 ## Other minor changes
 
 - Webpack2 support
+- Getting rid of the CDN to produce more efficient code-splitting bundles
 - `getInitialProps` will receive an `ev` parameter with the event that originated the page load (in the case of for example, `popstate` or `click` on a `<Link />`)
 
 # Next for Next
