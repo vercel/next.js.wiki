@@ -14,7 +14,7 @@ By defining a `next.config.js` you'll be able to override webpack and babel at r
 ```js
 module.exports = {
   webpack (cfg) {
-    return { ...cfg, { your: 'extension' }
+    return { ...cfg, { your: 'extension' } }
   } 
 }
 ```
