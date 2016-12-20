@@ -23,7 +23,7 @@ Make sure it's installed by running `npm install` or `yarn`.
 
 ## Defining a custom `<Document>`
 
-Create `pages/document.js` with the following:
+Create `pages/_document.js` with the following:
 
 ```jsx
 import Document, { Head, Main, NextScript } from `next/document`
