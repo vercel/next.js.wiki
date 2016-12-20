@@ -19,6 +19,8 @@ Start by adding `glamor` to `package.json`. For this example, I used `2.20.12` a
 }
 ```
 
+Make sure it's installed by running `npm install` or `yarn`.
+
 ## Defining a custom `<Document>`
 
 Create `pages/document.js` with the following:
