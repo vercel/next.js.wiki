@@ -4,7 +4,7 @@
 
 Next.js allows you to use any 3rd-party JavaScript out of the box. In the case of CSS engines, however, it's useful to attach styles in the `<head>` of the page upon server-rendering.
 
-To make `styled-components` be as effective as possible and avoid a ["flash of unstyled content"](https://en.wikipedia.org/wiki/Flash_of_unstyled_content), you can override `<Document>` to flush the styles.
+To make `glamor` be as effective as possible and avoid a ["flash of unstyled content"](https://en.wikipedia.org/wiki/Flash_of_unstyled_content), you can override `<Document>` to flush the styles.
 
 ## Adding the dependency
 
