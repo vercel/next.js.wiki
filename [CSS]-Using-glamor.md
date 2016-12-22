@@ -30,22 +30,21 @@ import Document, { Head, Main, NextScript } from `next/document`
 import { renderStatic } from 'glamor/server'
 
 export default class MyDocument extends Document {
-  static async getInitialProps (ctx) {
-    let style
-    const renderPage = () => {
-      const { html, css } = renderStatic(ctx.renderPage)
-      style = css
-      return html
-    }
-    const props = await Document.getInitialProps({ ...ctx, renderPage })
-    return { ...props, style }
+  static async getInitialProps ({ renderPage }) {
+    let head
+    const { html, css } = renderStatic(() => {
+      const page = renderPage()
+      head = page.head
+      return page.html
+    })
+    return { html, head, css }
   }
 
   render () {
     return (
      <html>
        <Head>
-         <style dangerouslySetInnerHTML={{ __html: this.props.style }} />
+         <style dangerouslySetInnerHTML={{ __html: this.props.css }} />
        </Head>
        <body>
          <Main />
