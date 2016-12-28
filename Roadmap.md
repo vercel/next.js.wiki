@@ -126,7 +126,7 @@ or simply fall back to using `next/link`
 # Next for Next
 
 The main priorities right after `2.0.0` will be to land
-- Custom runtimes support. We're particularly interested in running Next.js on top of Inferno and Preact. In the foreseeable future, however, Next.js will continue to work directly on top of React.
+- Lazy route compilation, faster everything
 - Static site exporting via `next export`. This is potentially very interesting when combined with systems like Cordova / Phonegap
 
 Some things we would like to contemplate for `3.0.0`, which we don't anticipate will be breaking or bloating changes:
