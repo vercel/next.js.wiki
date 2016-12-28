@@ -1,0 +1,1 @@
+This example is now found on the [examples](https://github.com/zeit/next.js/tree/master/examples) directory as [`with-redux`](https://github.com/zeit/next.js/tree/master/examples/with-redux)
