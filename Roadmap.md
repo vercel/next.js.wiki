@@ -128,8 +128,8 @@ or simply fall back to using `next/link`
 The main priorities right after `2.0.0` will be to land
 - Lazy route compilation during development, faster everything
 - Static site exporting via `next export`. This is potentially very interesting when combined with systems like Cordova / Phonegap
+- Making sure dynamic module loading is easy (either via `System.import` or `require.ensure`)
 
 Some things we would like to contemplate for `3.0.0`, which we don't anticipate will be breaking or bloating changes:
 
-- Making sure dynamic module loading is easy (either via `System.import` or `require.ensure`)
 - Making sure you can "mount" next apps. For example, `/` could be your `homepage` next app, and `/blog` a sub-app
