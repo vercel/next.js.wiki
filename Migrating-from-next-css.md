@@ -7,3 +7,50 @@ You can either move your code to use `styled-jsx` or keep using your favorite cs
 - [CXS](https://github.com/zeit/next.js/tree/master/examples/with-cxs)
 - [Styled components](https://github.com/zeit/next.js/tree/master/examples/with-styled-components)
 - [Styletron](https://github.com/zeit/next.js/tree/master/examples/with-styletron)
+
+### A styled-jsx example
+
+`styled-jsx` attempts to stay as close as possible to normal CSS, but in a completely isolated way. Selectors only impact the JSX definitions of your component.
+
+Before, with `glamor` (what we used for next `<2.0.0`) you would do:
+
+```js
+const MyComponent = () => (
+  <div className={styles}>
+    <p>Hello World</p>
+  </div>
+)
+
+const styles = style({
+  font: '15px Helvetica, Arial, sans-serif',
+  background: '#eee',
+  padding: '100px',
+  textAlign: 'center',
+  transition: '100ms ease-in background',
+  ':hover': {
+    background: '#ccc'
+  }
+})
+```
+
+With `styled-jsx`, which is built-in in Next 2.0+ the equivalent CSS is:
+
+```
+const MyComponent = () => (
+  <div className='hello'>
+    <p>Hello World</p>
+    <style jsx>{`
+      .hello {
+        font: 15px Helvetica, Arial, sans-serif;
+        background: #eee;
+        padding: 100px;
+        text-align: center;
+        transition: 100ms ease-in background;
+      }
+      .hello:hover {
+        background: #ccc;
+      }
+    `}</style>
+  </div>
+)
+```
