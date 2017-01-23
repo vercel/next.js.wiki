@@ -35,7 +35,7 @@ const styles = style({
 
 With `styled-jsx`, which is built-in in Next 2.0+ the equivalent CSS is:
 
-```
+```jsx
 const MyComponent = () => (
   <div className='hello'>
     <p>Hello World</p>
