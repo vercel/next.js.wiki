@@ -12,7 +12,7 @@ You can either move your code to use `styled-jsx` or keep using your favorite cs
 
 `styled-jsx` attempts to stay as close as possible to normal CSS, but in a completely isolated way. Selectors only impact the JSX definitions of your component.
 
-Before, with `glamor` (what we used for next `<2.0.0`) you would do:
+Before, with `glamor` you would do:
 
 ```js
 const MyComponent = () => (
