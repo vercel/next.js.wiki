@@ -7,6 +7,7 @@ You can either move your code to use `styled-jsx` or keep using your favorite cs
 - [CXS](https://github.com/zeit/next.js/tree/master/examples/with-cxs)
 - [Styled components](https://github.com/zeit/next.js/tree/master/examples/with-styled-components)
 - [Styletron](https://github.com/zeit/next.js/tree/master/examples/with-styletron)
+- [Fela](https://github.com/zeit/next.js/tree/master/examples/with-fela)
 
 ### A styled-jsx example
 
