@@ -16,7 +16,6 @@ import Router from 'next/router'
 
 Router.onBuildIdMismatch = function() {
   location.reload()
-  return new Error('Reloading...')
 }
 ```
 
