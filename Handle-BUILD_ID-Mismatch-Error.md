@@ -6,3 +6,18 @@ This error usually occurred when a user tries to navigate some pages which there
 4. Now app is asking for the the related page with the version "v1" from the server.
 5. Since our server is in "v2", it doesn't know about "v1"
 6. Then it'll throw an error
+
+## How To Handle This Error
+
+Usually you can get rid of this error with a reload. So, we provide a hook where you can do that. 
+
+```js
+import Router from 'next/router'
+
+Router.onBuildIdMismatch = function() {
+  location.reload()
+  return new Error('Reloading...')
+}
+```
+
+> Make sure to do this is in a module which is imported by every page in your app.
