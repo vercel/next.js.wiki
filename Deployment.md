@@ -19,3 +19,9 @@ The best fix is to build the app once with `next build` and run many instances. 
 * Build your app with `next build`
 * Then replace the content of `.next/BUILD_ID` with your new id.
 * Make sure that id is unique across all the instances. (For an example, GIT commit id)
+
+## Running Different Versions
+
+Specially with rolling-deployment techniques, it's possible to have two versions of your app running behind a single domain name.
+
+If that's the case, make sure to use [Sticky Sessions](http://stackoverflow.com/questions/10494431/sticky-and-non-sticky-sessions) (or a similar method) to route all the traffic from a given user to the same version. Otherwise, you'll see errors when loading JavaScript assets and pages.
