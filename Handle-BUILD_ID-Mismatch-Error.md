@@ -14,7 +14,7 @@ Usually you can get rid of this error with a reload. So, we provide a hook where
 ```js
 import Router from 'next/router'
 
-Router.onAppUpdated= function(nextRoute) {
+Router.onAppUpdated = function(nextRoute) {
   location.href = nextRoute
 }
 ```
