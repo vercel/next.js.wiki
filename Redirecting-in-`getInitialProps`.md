@@ -6,7 +6,7 @@ export default class extends React.component {
       res.writeHead(301, {
           Location: 'http://example.com'
       })
-      res.finished = true
+      res.end()
     } else {
       Router.replace('http://example.com')
     }
