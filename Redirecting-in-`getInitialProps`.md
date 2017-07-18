@@ -7,6 +7,7 @@ export default class extends React.component {
           Location: 'http://example.com'
       })
       res.end()
+      res.finished = true
     } else {
       Router.replace('http://example.com')
     }
