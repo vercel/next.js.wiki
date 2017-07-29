@@ -57,7 +57,7 @@ pages/
   index.js
 ```
 
-Notice that `components/` is completely arbitrary, but I happen to like that structure. Then `components/meta.js` can introduce the `<Head>` with `<style global jsx/>`, so that it can be applied to every page.
+Notice that `components/` is completely arbitrary, but I happen to like that structure. Then `components/meta.js` can introduce the `<Head>` with `<style jsx global>`, so that it can be applied to every page.
 
 It's also possible to create "master layouts" that embed these components on your behalf, by leveraging React's `children` property.
 
