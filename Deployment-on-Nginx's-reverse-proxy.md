@@ -28,3 +28,4 @@ $ sudo service nginx restart
 * Build your app with ```next build```
 * Start your app with pm2 or other process manager from production build directory
   * ```pm2 start npm --name "next" -- start```
+* Please note that if you are using a [custom server](https://github.com/zeit/next.js/tree/master/examples/custom-server-express), you will still need to start the custom server from its resident folder rather than running ```next start``` from the production build directory
