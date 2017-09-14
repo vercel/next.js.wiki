@@ -1,1 +1,1 @@
-Welcome to the next.js wiki!
+Welcome to the Next.js wiki!
