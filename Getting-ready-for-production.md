@@ -7,26 +7,28 @@ Use an custom express server like [custom-server-express](https://github.com/zei
 Add this to the server.js
 ```javascript
 const compression = require('compression')  
-.  
-.  
+...
 app.prepare()  
 .then(() => {  
   const server = express()  
-  server.use(compression())  
+  server.use(compression()) 
+... 
 ```
 
 ### Adding custom headers to express
 Add this to the server.js
 ```javascript
+...
 var setCustomHeaderFunc = function(req, res, next) {
     res.set('SpecialCustomHeader', 'super-awesome-value')
     next()
 };
-
+...
 app.prepare()  
 .then(() => {  
   const server = express()  
   server.use('*', setCustomHeaderFunc)
+...
 ```
 
 ### Adding LRU cache to express
