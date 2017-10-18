@@ -29,5 +29,8 @@ app.prepare()
   server.use('*', setCustomHeaderFunc)
 ```
 
+### Adding LRU cache to express
+https://github.com/Sly777/ran/blob/master/server.js
+
 ## Support new HTTP2 protocol (Express, Koa, Hapi)
 https://github.com/IvanJov/node-on-http2
