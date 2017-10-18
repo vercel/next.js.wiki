@@ -28,3 +28,6 @@ app.prepare()
   const server = express()  
   server.use('*', setCustomHeaderFunc)
 ```
+
+## Support new HTTP2 protocol (Express, Koa, Hapi)
+https://github.com/IvanJov/node-on-http2
