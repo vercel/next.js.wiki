@@ -35,7 +35,7 @@ app.prepare().then(() => {
   const server = express();
   server.get('*', (req, res) => {
     const parsedUrl = parse(req.url, true);
-    const { pathname, query } = parsedUrl;
+    const { pathname, query = {} } = parsedUrl;
     const route = routes[pathname];
     if (route) {
       return app.render(req, res, route.page, route.query);
