@@ -1,4 +1,4 @@
-Deploying a Next.js app is pretty simple. You could deploy it with almost anywhere Node.js is supported.
+Deploying a Next.js app is pretty simple. You could deploy it almost anywhere Node.js is supported.
 
 ## Deploying Multiple Instances
 
