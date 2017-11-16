@@ -1,6 +1,7 @@
 ```jsx
 import React from 'react'
-export default class extends React.component {
+import Router from 'next/router'
+export default class extends React.Component {
   static async getInitialProps({ res }) {
     if (res) {
       res.writeHead(301, {
