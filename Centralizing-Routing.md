@@ -45,7 +45,7 @@ app.prepare().then(() => {
 
   server.listen(PORT, (err) => {
     if (err) throw err;
-    console.log(`> Ready for liftoff: http://localhost:${PORT}`);
+    console.log(`> Ready on http://localhost:${PORT}`);
   });
 });
 ```
