@@ -25,3 +25,7 @@ The best fix is to build the app once with `next build` and run many instances. 
 Specially with rolling-deployment techniques, it's possible to have two versions of your app running behind a single domain name.
 
 If that's the case, make sure to use [Sticky Sessions](http://stackoverflow.com/questions/10494431/sticky-and-non-sticky-sessions) (or a similar method) to route all the traffic from a given user to the same version. Otherwise, you'll see errors when loading JavaScript assets and pages.
+
+## See also
+
+[Handle-BUILD_ID-Mismatch-Error](https://github.com/zeit/next.js/wiki/Handle-BUILD_ID-Mismatch-Error)
