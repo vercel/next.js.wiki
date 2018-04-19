@@ -38,7 +38,7 @@ app.prepare().then(() => {
     const { pathname, query = {} } = parsedUrl;
     const route = routes[pathname];
     if (route) {
-      return app.render(req, res, route.page, route.query);
+      return app.render(req, res, route.page, query);
     }
     return handle(req, res);
   });
