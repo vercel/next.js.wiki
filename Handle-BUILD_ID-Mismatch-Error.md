@@ -1,3 +1,5 @@
+**This has been removed in Next.js 5.1**
+
 This error usually occurred when a user tries to navigate some pages which there's a new deployment is happening. Here's how this error could happen.
 
 1. We've deployed v1 and the user has loaded an app with v1.
