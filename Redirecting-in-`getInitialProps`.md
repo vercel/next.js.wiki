@@ -11,7 +11,7 @@ export default class extends React.Component {
       res.end()
       res.finished = true
     } else {
-      Router.replace('http://example.com')
+      Router.push('http://example.com')
     }
     return {}
   }
