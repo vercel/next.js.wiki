@@ -8,7 +8,7 @@ Otherwise, it's possible for your app to reload when your users navigate between
 
 ### Why?
 
-We generate a unique `BUILD_ID` for each time when you run `next build`. We use that id to detect new versions from the client side. If the client side app detect a new `BUILD_ID` it'll reload the page. With that, your users will use the latest version of your app always.
+We generate a unique `BUILD_ID` for each time when you run `next build`. We use that id to detect new versions from the client side. If the client side app detects a new `BUILD_ID` it'll reload the page. With that, your users will use the latest version of your app always.
 
 Since now you've multiple `BUILD_ID`s in different instances, our client side app thinks it's a new version and it tries to reload the app.
 
