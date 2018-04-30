@@ -1,3 +1,5 @@
+[Starting with Next.js 6](https://github.com/zeit/next.js/pull/4094), these instructions are obsolete. 
+
 When developing a Next.js app that will be statically exported for production, you'll likely find yourself hitting an issue with Next.js' current architecture, which separates the routes that are accessible when statically exported and the routes that are accessible when running your development server. Unless you're happy to build and export the entire project each time you make a change you'd like to see, you're likely to be frustrated by this separation.
 
 One solution to this issue is to make a routes module and consume it by both the development server and by the static export. Here's an example:
