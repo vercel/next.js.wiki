@@ -16,8 +16,8 @@ Since now you've multiple `BUILD_ID`s in different instances, our client side ap
 
 The best fix is to build the app once with `next build` and run many instances. Sometimes this is not possible. Then in those cases, you could override the `BUILD_ID` with your own id. Here's how to do it.
 
+* https://github.com/zeit/next.js#configuring-the-build-id
 * Build your app with `next build`
-* Then replace the content of `.next/BUILD_ID` with your new id.
 * Make sure that id is unique across all the instances. (For an example, GIT commit id)
 
 ## Running Different Versions
