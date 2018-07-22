@@ -17,7 +17,7 @@ module.exports = {
 }
 ```
 ## Alter link URLs
-You will also want to alter the links urls, because otherwise it will lead to 404, see this discussion: https://github.com/zeit/next.js/issues/3335
+You will also want to alter link URLs, because otherwise it will lead to 404.  See this discussion: https://github.com/zeit/next.js/issues/3335
 
 ## Pushing to GitHub Pages from a Subdirectory
 For more info on pushing to a `gh-pages` branch with a certain directory (like the default `out` directory), see here: https://gist.github.com/cobyism/4730490
