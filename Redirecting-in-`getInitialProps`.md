@@ -9,7 +9,6 @@ export default class extends React.Component {
         Location: 'http://example.com'
       })
       res.end()
-      res.finished = true
     } else {
       Router.push('http://example.com')
     }
