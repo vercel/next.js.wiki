@@ -1,1 +1,1 @@
-Welcome to the [Next.js](https://nextjs.org/) wiki
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/%D0%92%D0%B0%D1%81%D0%B8%D0%BB%D1%8C_%D0%93%D0%BE%D0%BB%D0%BE%D0%B1%D0%BE%D1%80%D0%BE%D0%B4%D1%8C%D0%BA%D0%BE.JPG/267px-%D0%92%D0%B0%D1%81%D0%B8%D0%BB%D1%8C_%D0%93%D0%BE%D0%BB%D0%BE%D0%B1%D0%BE%D1%80%D0%BE%D0%B4%D1%8C%D0%BA%D0%BE.JPG)
