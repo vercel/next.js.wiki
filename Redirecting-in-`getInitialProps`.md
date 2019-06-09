@@ -6,11 +6,11 @@ export default class extends React.Component {
   static async getInitialProps({ res }) {
     if (res) {
       res.writeHead(302, {
-        Location: 'http://example.com'
+        Location: '/about'
       })
       res.end()
     } else {
-      Router.push('http://example.com')
+      Router.push('/about')
     }
     return {}
   }
