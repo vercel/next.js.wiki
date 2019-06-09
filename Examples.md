@@ -1,1 +1,1 @@
-Next.js example webapps are in the [examples](https://github.com/zeit/next.js/tree/master/examples) directory.
+Next.js examples can be found in the [examples](https://github.com/zeit/next.js/tree/canary/examples) directory.
