@@ -1,1 +1,0 @@
-Since Next.js 5.1, when a new version is deployed Next.js will detect this automatically when `next/link` fails to load the page bundle, which will trigger a full page reload. Causing the user to immediately have the latest version of the code.
