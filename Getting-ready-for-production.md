@@ -18,4 +18,4 @@ app.prepare()
 ### Adding LRU cache to express
 
 - https://github.com/Sly777/ran/blob/master/server.js
-- https://www.scaleapi.com/blog/increasing-the-performance-of-dynamic-next-js-websites
+- https://scale.com/blog/performance-on-next-js-websites
