@@ -1,5 +1,3 @@
-Deploying a Next.js app over Nginx's reverse proxy is pretty simple.
-
 ## How?
 Add reverse proxy to your next app inside default location block in Nginx's site configuration
 ```
