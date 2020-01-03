@@ -1,1 +1,1 @@
-Welcome to the [Next.js](https://nextjs.org/) wiki
+The Next.js documentation is located at https://nextjs.org/docs
