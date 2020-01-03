@@ -1,1 +1,1 @@
-Moved to https://nextjs.org/docs/deployment
+See https://nextjs.org/docs/deployment
